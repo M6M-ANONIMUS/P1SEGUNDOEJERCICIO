@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Figuras Geométricas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2em;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            border: 1px solid #cccccc;
+            padding: 2em;
+            border-radius: 8px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .menu a {
+            display: block;
+            padding: 10px;
+            margin-bottom: 5px;
+            background-color: #f0f0f0;
+            text-decoration: none;
+            color: #333;
+            border-radius: 5px;
+        }
+        .menu a:hover {
+            background-color: #e0e0e0;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px dashed #666;
+            border-radius: 5px;
+            min-height: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Figuras Geométricas</h1>
+        
+        <h2>Menú de Opciones</h2>
+        <div class="menu">
+            <a href="#" onclick="showOption(1)">1. Cuadrado</a>
+            <a href="#" onclick="showOption(2)">2. Rectángulo</a>
+            <a href="#" onclick="showOption(3)">3. Triángulo</a>
+            <a href="#" onclick="showOption(4)">4. Esfera</a>
+            <a href="#" onclick="showOption(5)">5. Vector</a>
+        </div>
+        
+        <hr>
+        
+        <div id="option-container">
+            </div>
+
+        <div class="result" id="result-area">
+            <h3>Resultados:</h3>
+            <p id="result-text">Selecciona una opción para empezar.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
